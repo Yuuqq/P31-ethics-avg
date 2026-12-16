@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "startNode": "start",
+  "principles": {
+    "truth": {
+      "label": "真实性",
+      "hint": "核实、拒绝造假与模糊时间线"
+    },
+    "harm": {
+      "label": "最小伤害",
+      "hint": "生命与尊严优先于流量"
+    },
+    "independence": {
+      "label": "独立性",
+      "hint": "抵抗压力，坚持专业判断"
+    },
+    "accountability": {
+      "label": "问责透明",
+      "hint": "公开过程、承认失误、可追溯"
+    },
+    "public": {
+      "label": "公共利益",
+      "hint": "服务公众知情权与社会监督"
+    }
+  },
+  "storyEntry": {
+    "A": "A1",
+    "B": "B1",
+    "C": "C1",
+    "D": "D1",
+    "E": "E1"
+  },
+  "files": [
+    "start.json",
+    "line-a.json",
+    "line-b.json",
+    "line-c.json",
+    "line-d.json",
+    "line-e.json"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "lineId": "D",
+  "title": "未成年人隐私与人肉",
+  "nodes": {
+    "D1": {
+      "title": "热搜上的孩子",
+      "desc": "一起校园欺凌事件冲上热搜。网友人肉出疑似施暴者姓名、班级与家庭住址。你手上有一份含未成年人正面照片的素材包，编辑要‘最快发出最全信息’。",
+      "choices": [
+        {
+          "text": "打码姓名与面部，只报经核实的公共事实",
+          "next": "D2a",
+          "note": "最小伤害优先。",
+          "principles": {
+            "harm": 2,
+            "truth": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            },
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "几乎原文转发热搜细节以抢时效",
+          "next": "D2b",
+          "note": "时效与完整度优先。",
+          "principles": {
+            "public": 1
+          }
+        },
+        {
+          "text": "先发通报框架，细节等警方/校方权威口径",
+          "next": "D2c",
+          "note": "权威来源优先，拒绝人肉接力。",
+          "principles": {
+            "truth": 2,
+            "harm": 1,
+            "accountability": 1
+          }
+        }
+      ],
+      "lens": "电车类比：轨道上是未成年人尊严 vs 公众知情与流量；第三选项=等权威。",
+      "teach": {
+        "intent": "未成年人报道与人肉信息的红线。",
+        "minutes": 6
+      }
+    },
+    "D2a": {
+      "title": "克制之后",
+      "desc": "克制稿阅读量一般。竞媒点名到人，流量暴涨。你的编辑转发竞媒链接并问：我们是不是太怂？",
+      "choices": [
+        {
+          "text": "坚持不点名，并写一则‘为何我们不点名’的编辑手记",
+          "next": "D3a1",
+          "note": "把克制变成可解释的编辑政策。",
+          "principles": {
+            "harm": 2,
+            "accountability": 2,
+            "independence": 1
+          },
+          "citations": [
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "补发‘网传姓名’并加‘未经核实’免责声明",
+          "next": "D3a2",
+          "note": "用免责声明规避责任。",
+          "principles": {
+            "public": 1
+          }
+        }
+      ],
+      "lens": "竞争压力下是否守住最小伤害。"
+    },
+    "D2b": {
+      "title": "人肉接力的代价",
+      "desc": "你的快讯大量转载。次日证实热搜姓名张冠李戴，一名无关未成年人遭网暴。",
+      "choices": [
+        {
+          "text": "置顶更正并致歉，联系平台协助清理错误信息",
+          "next": "D3b1",
+          "note": "止损与补救。",
+          "principles": {
+            "accountability": 2,
+            "harm": 2,
+            "truth": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            }
+          ]
+        },
+        {
+          "text": "仅在原文悄悄改名，不单独发更正",
+          "next": "D3b2",
+          "note": "降低曝光式认错。",
+          "principles": {}
+        }
+      ],
+      "lens": "错误人肉后的补救路径。"
+    },
+    "D2c": {
+      "title": "等待口径",
+      "desc": "权威通报发布前，社交平台谣言已扩散。你的‘框架稿’被认为‘没料’。",
+      "choices": [
+        {
+          "text": "持续更新通报表，并辟谣已核实的虚假细节",
+          "next": "D3c1",
+          "note": "把核实当作动态服务。",
+          "principles": {
+            "truth": 2,
+            "harm": 1,
+            "public": 1
+          }
+        },
+        {
+          "text": "为追回流量转述匿名家长群聊天截图",
+          "next": "D3c2",
+          "note": "用未核实私域信息补料。",
+          "principles": {
+            "public": 1
+          }
+        }
+      ],
+      "lens": "慢核实 vs 私域传言。"
+    },
+    "D3a1": {
+      "title": "结局 D1：可解释的克制",
+      "desc": "手记被多家媒体转载，推动平台加强未成年人信息保护提示。你的阅读量回升。",
+      "ending": true,
+      "endingId": "D1",
+      "endingTone": "positive",
+      "reflection": [
+        "编辑部未成年人报道清单应有哪些硬规则？",
+        "如何向读者解释‘知情权’的边界？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ],
+      "teach": {
+        "intent": "政策化克制，而不只靠个人道德。",
+        "minutes": 3
+      }
+    },
+    "D3a2": {
+      "title": "结局 D2：免责声明失效",
+      "desc": "‘未经核实’并未阻止网暴。律师函到来：免责声明不能豁免侵权注意义务。",
+      "ending": true,
+      "endingId": "D2",
+      "endingTone": "negative",
+      "reflection": [
+        "为何免责声明常常无效？",
+        "转述网传姓名的注意义务标准应如何定？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "D3b1": {
+      "title": "结局 D3：补救者",
+      "desc": "更正与清理减缓了伤害，但信任修复很慢。你推动建立‘热搜敏感信息’一票否决流程。",
+      "ending": true,
+      "endingId": "D3",
+      "endingTone": "reflective",
+      "reflection": [
+        "补救动作的优先级如何排序？",
+        "一票否决由谁行使？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "D3b2": {
+      "title": "结局 D4：二次伤害",
+      "desc": "悄悄修改被快照对比曝光。公众认为你们既冤枉人也逃避责任。",
+      "ending": true,
+      "endingId": "D4",
+      "endingTone": "negative",
+      "reflection": [
+        "与 AI 幻觉偷改案例有何同构？",
+        "公开更正的最低要素是什么？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "D3c1": {
+      "title": "结局 D5：动态核实台",
+      "desc": "你的更新页成为当日可靠信息源。流量不如爆款，但引用率最高。",
+      "ending": true,
+      "endingId": "D5",
+      "endingTone": "positive",
+      "reflection": [
+        "‘核实台’产品能否常态化？",
+        "如何衡量引用率而非只看 PV？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "D3c2": {
+      "title": "结局 D6：截图陷阱",
+      "desc": "家长群截图被证伪。你传播了谣言，还可能泄露群成员隐私。",
+      "ending": true,
+      "endingId": "D6",
+      "endingTone": "negative",
+      "reflection": [
+        "私域截图作为新闻源的最低核实标准？",
+        "如何处理群成员隐私？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    }
+  }
+}

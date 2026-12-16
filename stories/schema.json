@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yuuqq.github.io/P31-ethics-avg/stories/schema.json",
+  "title": "P31 Story Pack Schema",
+  "description": "Field guide for P31 ethics AVG story JSON. Runtime validates a subset without requiring a schema library.",
+  "type": "object",
+  "required": [
+    "lineId",
+    "title",
+    "nodes"
+  ],
+  "properties": {
+    "lineId": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "nodes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "title",
+          "desc",
+          "choices"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          },
+          "lens": {
+            "type": "string"
+          },
+          "ending": {
+            "type": "boolean"
+          },
+          "endingId": {
+            "type": "string"
+          },
+          "endingTone": {
+            "enum": [
+              "positive",
+              "negative",
+              "reflective"
+            ]
+          },
+          "reflection": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "teach": {
+            "type": "object",
+            "properties": {
+              "intent": {
+                "type": "string"
+              },
+              "minutes": {
+                "type": "number"
+              }
+            }
+          },
+          "choices": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "text",
+                "next",
+                "principles"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                },
+                "principles": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "number"
+                  }
+                },
+                "citations": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "text",
+                      "source"
+                    ],
+                    "properties": {
+                      "text": {
+                        "type": "string"
+                      },
+                      "source": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
