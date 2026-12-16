@@ -18,6 +18,10 @@
   - [x] 分支流转
   - [x] 结局触发
   - [x] 路径记录
+  - [x] 原则画像结算（本机）
+  - [x] 撤销上一步
+  - [x] 复制/导出路径
+  - [x] 已探索结局 localStorage
 
 ## Accessibility Checks
 
