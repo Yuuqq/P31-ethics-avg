@@ -1,0 +1,57 @@
+{
+  "lineId": "start",
+  "title": "选题入口",
+  "nodes": {
+    "start": {
+      "title": "选择你的伦理困境",
+      "desc": "你是一名刚入职的调查记者。今天，编辑部给了你五个选题。每个选题都将考验你的伦理判断。",
+      "lens": "五条线分别对应不同的“电车”：现场生死、信源暴露、AI 幻觉、隐私伤害、利益冲突——拉杆与不拉杆都有代价。",
+      "teach": {
+        "intent": "开场选线：让学生先意识到伦理困境是多元的，而非单一电车模型。",
+        "minutes": 2
+      },
+      "choices": [
+        {
+          "text": "故事A：灾难现场报道",
+          "next": "A1",
+          "note": "进入灾难报道伦理线",
+          "principles": {
+            "public": 1
+          }
+        },
+        {
+          "text": "故事B：匿名举报人",
+          "next": "B1",
+          "note": "进入信源保护伦理线",
+          "principles": {
+            "public": 1
+          }
+        },
+        {
+          "text": "故事C：AI 生成内容审核",
+          "next": "C1",
+          "note": "进入AI伦理与真实性线",
+          "principles": {
+            "truth": 1
+          }
+        },
+        {
+          "text": "故事D：未成年人隐私与人肉",
+          "next": "D1",
+          "note": "进入隐私与最小伤害线",
+          "principles": {
+            "harm": 1
+          }
+        },
+        {
+          "text": "故事E：广告商施压与编辑墙",
+          "next": "E1",
+          "note": "进入独立性与利益冲突线",
+          "principles": {
+            "independence": 1
+          }
+        }
+      ]
+    }
+  }
+}

@@ -22,6 +22,13 @@
   - [x] 撤销上一步
   - [x] 复制/导出路径
   - [x] 已探索结局 localStorage
+  - [x] stories JSON 加载与图校验
+  - [x] `?story=` 深链接
+  - [x] 反思题 / 准则引用 / 讲师模式
+  - [x] Markdown 讲义导出
+  - [x] 分支地图与双路径对比
+  - [x] 故事线 D/E 与三选一节点
+  - [x] 数字键快捷键与标题焦点
 
 ## Accessibility Checks
 

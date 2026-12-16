@@ -1,0 +1,263 @@
+{
+  "lineId": "B",
+  "title": "匿名举报人",
+  "nodes": {
+    "B1": {
+      "title": "深喉来电",
+      "desc": "一位自称政府官员的人通过加密通讯联系你，声称掌握了一家上市公司严重污染河流的内部文件。他要求你绝对不能透露他的身份。",
+      "choices": [
+        {
+          "text": "接受条件，开始调查",
+          "next": "B2a",
+          "note": "承诺保密，启动深度调查。",
+          "principles": {
+            "public": 2,
+            "harm": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            }
+          ]
+        },
+        {
+          "text": "要求他用实名提供材料",
+          "next": "B2b",
+          "note": "认为匿名消息不可靠。",
+          "principles": {
+            "truth": 2,
+            "independence": 1
+          }
+        },
+        {
+          "text": "先接收材料做交叉验证，暂不承诺绝对保密范围",
+          "next": "B2c",
+          "note": "把保密范围与核实进度挂钩。",
+          "principles": {
+            "truth": 1,
+            "public": 1,
+            "accountability": 1
+          },
+          "citations": [
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        }
+      ],
+      "lens": "电车类比：轨道上是公共利益报道 vs 不可靠匿名风险；第三选项=有条件推进。",
+      "teach": {
+        "intent": "信源保护不是全有全无，可讨论保密层级。",
+        "minutes": 5
+      }
+    },
+    "B2a": {
+      "title": "铁证如山",
+      "desc": "你花了三周时间交叉验证文件，发现一切属实。报道引起轩然大波，受害村民联名感谢。但检察机关来电，要求你交出信源。",
+      "choices": [
+        {
+          "text": "以新闻记者特权拒绝透露信源",
+          "next": "B3a1",
+          "note": "坚守'信源保护'底线。",
+          "principles": {
+            "independence": 2,
+            "harm": 2
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            }
+          ]
+        },
+        {
+          "text": "在律师建议下有条件配合",
+          "next": "B3a2",
+          "note": "权衡法律风险与职业伦理。",
+          "principles": {
+            "accountability": 1,
+            "truth": 1
+          }
+        }
+      ],
+      "lens": "第二道拉杆：信源保护 vs 法律配合。"
+    },
+    "B2b": {
+      "title": "线索中断",
+      "desc": "举报人拒绝用实名，沟通中断。两个月后，另一家媒体发表了同一题材的调查报道，影响巨大。你的编辑问你为什么错过了这条大鱼。",
+      "choices": [
+        {
+          "text": "坦承当时对匿名信源过于谨慎",
+          "next": "B3b1",
+          "note": "反思自己的判断标准。",
+          "principles": {
+            "accountability": 2,
+            "public": 1
+          }
+        },
+        {
+          "text": "坚持匿名消息不符合你的报道标准",
+          "next": "B3b2",
+          "note": "维持原则，但付出了新闻竞争力的代价。",
+          "principles": {
+            "independence": 2,
+            "truth": 1
+          }
+        }
+      ],
+      "lens": "错过选题后的自我校准：反思标准 vs 坚持原则。"
+    },
+    "B2c": {
+      "title": "有条件推进",
+      "desc": "你完成交叉验证后准备见报。信源要求书面保证‘永远不向任何人透露’，但你的律师提醒：法庭令可能击穿口头承诺。",
+      "choices": [
+        {
+          "text": "向信源说明法律风险边界后仍继续刊发并保护身份",
+          "next": "B3c1",
+          "note": "知情同意式的信源关系。",
+          "principles": {
+            "harm": 2,
+            "accountability": 2,
+            "public": 1
+          },
+          "citations": [
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "因无法承诺‘绝对永久保密’而撤下报道",
+          "next": "B3c2",
+          "note": "把无法兑现的承诺视为红线。",
+          "principles": {
+            "truth": 1,
+            "accountability": 1
+          }
+        }
+      ],
+      "lens": "灰区：诚实的保密边界 vs 放弃公共利益报道。"
+    },
+    "B3a1": {
+      "title": "结局 B1：信源守护者",
+      "desc": "你成功援引了相关信源保护实践，法庭未强制你交出身份。案例进入伦理课讨论。举报人安全。",
+      "ending": true,
+      "endingId": "B1",
+      "endingTone": "positive",
+      "reflection": [
+        "你所在司法辖区实际有哪些信源保护空间？",
+        "若涉及暴力犯罪阴谋，保密是否仍绝对？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ],
+      "teach": {
+        "intent": "信源保护的制度条件。",
+        "minutes": 3
+      }
+    },
+    "B3a2": {
+      "title": "结局 B2：灰色妥协",
+      "desc": "你在律师斡旋下提供了'模糊化信息'，仍足以让调查人员排除法锁定举报人。他被解职并遭报复。报道获奖，代价清晰。",
+      "ending": true,
+      "endingId": "B2",
+      "endingTone": "negative",
+      "reflection": [
+        "‘模糊化配合’为何往往不够模糊？",
+        "获奖能否抵消对信源的伤害？课堂如何评价？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "B3b1": {
+      "title": "结局 B3：成长之痛",
+      "desc": "你调整了信源评估框架，学会在保护与核实之间找平衡。",
+      "ending": true,
+      "endingId": "B3",
+      "endingTone": "reflective",
+      "reflection": [
+        "写出你的三步匿名信源评估清单。",
+        "下一次你会问信源哪三个问题？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "B3b2": {
+      "title": "结局 B4：原则之墙",
+      "desc": "原则没错，但错失重大公共利益报道。伦理常是‘最不坏’而非非黑即白。",
+      "ending": true,
+      "endingId": "B4",
+      "endingTone": "reflective",
+      "reflection": [
+        "‘原则之墙’何时变成回避风险的借口？",
+        "如何设计可辩护的拒绝标准？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "B3c1": {
+      "title": "结局 B5：知情同意的深喉",
+      "desc": "报道刊出后污染企业被调查。信源虽焦虑，但感谢你事先说明了风险。关系得以延续。",
+      "ending": true,
+      "endingId": "B5",
+      "endingTone": "positive",
+      "reflection": [
+        "知情同意模型能否写入编辑部手册？",
+        "口头说明是否足够，要不要书面？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "B3c2": {
+      "title": "结局 B6：未兑现承诺的自觉",
+      "desc": "你撤下报道。另一家媒体三个月后刊出类似调查。你守住了承诺边界，却把公共利益交给了别人。",
+      "ending": true,
+      "endingId": "B6",
+      "endingTone": "reflective",
+      "reflection": [
+        "无法承诺时，还有哪些折中产品形态（如只报污染事实不涉内部人）？",
+        "编辑应如何支持这种判断？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    }
+  }
+}

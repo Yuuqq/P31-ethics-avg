@@ -1,0 +1,256 @@
+{
+  "lineId": "C",
+  "title": "AI 生成内容审核",
+  "nodes": {
+    "C1": {
+      "title": "AI 陷阱",
+      "desc": "你收到一份自媒体投稿，文章写得深入翔实。但你的直觉告诉你这可能是 AI 生成的。编辑催你今天必须上线。",
+      "choices": [
+        {
+          "text": "立即用检测工具分析",
+          "next": "C2a",
+          "note": "先验证真伪再决定。",
+          "principles": {
+            "truth": 2,
+            "accountability": 1
+          },
+          "citations": [
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "文章质量高就行，不必纠结是否AI写的",
+          "next": "C2b",
+          "note": "认为内容质量比生成方式更重要。",
+          "principles": {
+            "public": 1
+          }
+        },
+        {
+          "text": "先做关键事实与引用核查，同时抽检 AIGC，二者并行",
+          "next": "C2c",
+          "note": "把真实性核查置于工具标签之上。",
+          "principles": {
+            "truth": 2,
+            "accountability": 1,
+            "public": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            }
+          ]
+        }
+      ],
+      "lens": "电车类比：时效压力 vs 真实性把关；第三选项=工具+事实双轨。",
+      "teach": {
+        "intent": "AI 检测不是终点，事实核查才是。",
+        "minutes": 5
+      }
+    },
+    "C2a": {
+      "title": "检测结果模糊",
+      "desc": "AIGC 检测器显示 65% 概率为 AI 生成。投稿人声称'只是用AI辅助润色过'。",
+      "choices": [
+        {
+          "text": "要求投稿人提供原始草稿和修改记录",
+          "next": "C3a1",
+          "note": "追求创作链条可追溯。",
+          "principles": {
+            "truth": 2,
+            "accountability": 2
+          }
+        },
+        {
+          "text": "在文末标注'本文可能经AI辅助创作'后发布",
+          "next": "C3a2",
+          "note": "透明度与效率折中。",
+          "principles": {
+            "accountability": 2,
+            "public": 1
+          }
+        }
+      ],
+      "lens": "不确定证据下的第二道选择。"
+    },
+    "C2b": {
+      "title": "深度伪造",
+      "desc": "文章上线后大获好评。三天后读者发现文中‘学术论文’不存在——AI 幻觉。",
+      "choices": [
+        {
+          "text": "立即撤稿并发布更正声明",
+          "next": "C3b1",
+          "note": "承认失误，及时止损。",
+          "principles": {
+            "accountability": 2,
+            "truth": 2
+          },
+          "citations": [
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "悄悄删除错误引用，不发更正",
+          "next": "C3b2",
+          "note": "试图掩盖问题。",
+          "principles": {}
+        }
+      ],
+      "lens": "错误已发生：公开更正 vs 悄然掩盖。"
+    },
+    "C2c": {
+      "title": "双轨核查",
+      "desc": "事实核查发现两处引用可疑；AIGC 分数中等。截稿前两小时，你必须决定。",
+      "choices": [
+        {
+          "text": "推迟上线，向编辑说明核查未完成",
+          "next": "C3c1",
+          "note": "时效让位于真实性。",
+          "principles": {
+            "truth": 2,
+            "independence": 1,
+            "accountability": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            }
+          ]
+        },
+        {
+          "text": "删除可疑段落并标注AI辅助后上线",
+          "next": "C3c2",
+          "note": "有限透明的风险控制。",
+          "principles": {
+            "accountability": 1,
+            "public": 1,
+            "truth": 1
+          }
+        }
+      ],
+      "lens": "截稿钟声：推迟 vs 有限发布。"
+    },
+    "C3a1": {
+      "title": "结局 C1：严谨守门人",
+      "desc": "投稿人无法提供草稿，承认全文由 ChatGPT 完成。你拒稿，维护原创承诺。",
+      "ending": true,
+      "endingId": "C1",
+      "endingTone": "positive",
+      "reflection": [
+        "拒稿标准如何对投稿人公开透明？",
+        "AI 辅助润色与全文代写的边界如何写进指南？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "C3a2": {
+      "title": "结局 C2：透明折中",
+      "desc": "标注上线后部分读者感谢透明，也有人批评降低标准。你推动制定《AI辅助内容标注指南》。",
+      "ending": true,
+      "endingId": "C2",
+      "endingTone": "reflective",
+      "reflection": [
+        "标注能否替代核查？",
+        "指南里最少要有哪五条？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "C3b1": {
+      "title": "结局 C3：亡羊补牢",
+      "desc": "更正声明解释了 AI 幻觉机制。编辑部建立强制事实核查流程。",
+      "ending": true,
+      "endingId": "C3",
+      "endingTone": "reflective",
+      "reflection": [
+        "更正声明的最佳结构是什么？",
+        "如何避免‘亡羊’一再发生？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "C3b2": {
+      "title": "结局 C4：信任崩塌",
+      "desc": "网页快照曝光悄然修改。‘偷改稿件’上热搜，你被停职。",
+      "ending": true,
+      "endingId": "C4",
+      "endingTone": "negative",
+      "reflection": [
+        "为何‘偷偷改’往往比公开错更致命？",
+        "版本留痕制度应如何设计？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "C3c1": {
+      "title": "结局 C5：敢说不截稿",
+      "desc": "推迟一天后完整核查上线，未再发现硬伤。编辑开始把‘可推迟’写进流程例外条款。",
+      "ending": true,
+      "endingId": "C5",
+      "endingTone": "positive",
+      "reflection": [
+        "哪些选题允许破截稿？谁有权批准？",
+        "如何防止‘可推迟’被滥用为拖延？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "C3c2": {
+      "title": "结局 C6：有限发布的争议",
+      "desc": "删段上线后仍有读者质疑残留表述。你学会了：有限透明仍需完整事实底线。",
+      "ending": true,
+      "endingId": "C6",
+      "endingTone": "reflective",
+      "reflection": [
+        "删段是否构成对读者的误导？",
+        "若必须发，最低核查清单是什么？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    }
+  }
+}

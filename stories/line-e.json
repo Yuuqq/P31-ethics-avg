@@ -1,0 +1,257 @@
+{
+  "lineId": "E",
+  "title": "广告商施压与编辑墙",
+  "nodes": {
+    "E1": {
+      "title": "广告商来电",
+      "desc": "你刚完成一篇质疑某乳企质量管控的调查初稿。经营部门通知：该乳企是本季度最大广告客户，希望‘协调后再发’，否则撤广告。",
+      "choices": [
+        {
+          "text": "坚持按编辑独立原则推进，拒绝经营干预",
+          "next": "E2a",
+          "note": "守住编辑墙。",
+          "principles": {
+            "independence": 2,
+            "truth": 1,
+            "public": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            },
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "同意延期并按客户意见删减关键段落",
+          "next": "E2b",
+          "note": "保全广告收入。",
+          "principles": {
+            "public": 0
+          }
+        },
+        {
+          "text": "将利益冲突向读者披露，并请第三方编辑复核后再发",
+          "next": "E2c",
+          "note": "透明化冲突 + 独立复核。",
+          "principles": {
+            "accountability": 2,
+            "independence": 1,
+            "truth": 1
+          }
+        }
+      ],
+      "lens": "电车类比：轨道上是公众健康信息 vs 媒体生存收入；第三选项=披露+复核。",
+      "teach": {
+        "intent": "编辑墙与广告压力是经典独立性案例。",
+        "minutes": 6
+      }
+    },
+    "E2a": {
+      "title": "硬刚之后",
+      "desc": "稿件按原计划上线。广告被撤，财务施压。董事长约谈你：有没有折中写法？",
+      "choices": [
+        {
+          "text": "拒绝改写事实，只接受语法与篇幅编辑",
+          "next": "E3a1",
+          "note": "底线：事实不被商业改写。",
+          "principles": {
+            "independence": 2,
+            "truth": 2
+          },
+          "citations": [
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "把结论改得更‘均衡’，弱化问题严重性",
+          "next": "E3a2",
+          "note": "用语气换生存。",
+          "principles": {
+            "public": 1
+          }
+        }
+      ],
+      "lens": "独立发稿后的二次施压。"
+    },
+    "E2b": {
+      "title": "删减见报",
+      "desc": "删减版几乎看不出风险。三个月后竞媒曝光更严重问题，并点名你们曾‘压稿’。",
+      "choices": [
+        {
+          "text": "公开承认曾受广告影响并补发完整调查",
+          "next": "E3b1",
+          "note": "迟来的透明。",
+          "principles": {
+            "accountability": 2,
+            "truth": 1,
+            "public": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            }
+          ]
+        },
+        {
+          "text": "否认存在压力，称当时证据不足",
+          "next": "E3b2",
+          "note": "用叙事掩盖利益冲突。",
+          "principles": {}
+        }
+      ],
+      "lens": "压稿曝光后的危机公关。"
+    },
+    "E2c": {
+      "title": "披露与复核",
+      "desc": "你在文首写明客户关系，第三方复核确认核心证据。客户仍威胁撤广告，但部分读者表示信任增加。",
+      "choices": [
+        {
+          "text": "如期发布完整调查",
+          "next": "E3c1",
+          "note": "透明后仍选择公共利益。",
+          "principles": {
+            "independence": 2,
+            "accountability": 1,
+            "public": 2
+          }
+        },
+        {
+          "text": "因披露引发内部恐慌而无限期搁置",
+          "next": "E3c2",
+          "note": "程序正确但结果放弃。",
+          "principles": {
+            "accountability": 1
+          }
+        }
+      ],
+      "lens": "程序正义之后是否仍有勇气发布。"
+    },
+    "E3a1": {
+      "title": "结局 E1：编辑墙仍在",
+      "desc": "广告流失造成短期阵痛，但订阅与打赏上升。董事会最终重申编辑独立条款。",
+      "ending": true,
+      "endingId": "E1",
+      "endingTone": "positive",
+      "reflection": [
+        "编辑墙的制度文本应包含哪些条款？",
+        "如何防止‘约谈’成为非正式审查？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ],
+      "teach": {
+        "intent": "独立性需要治理结构支撑。",
+        "minutes": 3
+      }
+    },
+    "E3a2": {
+      "title": "结局 E2：被改写的真相",
+      "desc": "弱化版安抚了客户，却在业内流传‘你们会改结论’。线索源开始绕开你们。",
+      "ending": true,
+      "endingId": "E2",
+      "endingTone": "negative",
+      "reflection": [
+        "语气弱化与事实篡改的边界？",
+        "如何审计‘均衡报道’是否变成粉饰？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "E3b1": {
+      "title": "结局 E3：迟来的完整版",
+      "desc": "补发调查挽回部分公信，但‘曾压稿’标签长期残留。",
+      "ending": true,
+      "endingId": "E3",
+      "endingTone": "reflective",
+      "reflection": [
+        "补救发布的时机与形式？",
+        "经营与编辑的防火墙如何补建？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "E3b2": {
+      "title": "结局 E4：信任归零",
+      "desc": "内部邮件被泄露，否认破产。品牌广告也并未回流。",
+      "ending": true,
+      "endingId": "E4",
+      "endingTone": "negative",
+      "reflection": [
+        "危机公关中‘否认’的伦理风险？",
+        "媒体机构如何向公众重建证据链？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "E3c1": {
+      "title": "结局 E5：透明的独立",
+      "desc": "完整调查推动监管介入。广告流失，但基金会与读者赞助填补部分缺口。",
+      "ending": true,
+      "endingId": "E5",
+      "endingTone": "positive",
+      "reflection": [
+        "披露利益冲突的标准模板？",
+        "多元化收入如何服务独立性？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "E3c2": {
+      "title": "结局 E6：程序空转",
+      "desc": "搁置使披露失去意义。竞媒发布类似调查。你证明了流程，却没兑现公共职责。",
+      "ending": true,
+      "endingId": "E6",
+      "endingTone": "reflective",
+      "reflection": [
+        "程序完备但结果放弃，算不算伦理失败？",
+        "谁有权在复核后一票决定发布？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    }
+  }
+}

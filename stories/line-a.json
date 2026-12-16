@@ -1,0 +1,314 @@
+{
+  "lineId": "A",
+  "title": "灾难现场报道",
+  "nodes": {
+    "A1": {
+      "title": "灾难前线",
+      "desc": "一座工厂爆炸，你赶到现场。浓烟滚滚，有伤者在呼救。你手中的相机可以拍下珍贵的第一手独家画面。",
+      "choices": [
+        {
+          "text": "放下相机，先救人",
+          "next": "A2a",
+          "note": "选择生命优先于报道。",
+          "principles": {
+            "harm": 2,
+            "accountability": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            },
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "先拍摄记录，再报警施救",
+          "next": "A2b",
+          "note": "选择记录优先，认为报道也是一种拯救。",
+          "principles": {
+            "public": 2,
+            "truth": 1
+          },
+          "citations": [
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "一边低声呼叫急救，一边用手机远距拍摄但不靠近伤者",
+          "next": "A2c",
+          "note": "尝试兼顾救援联络与有限记录。",
+          "principles": {
+            "harm": 1,
+            "public": 1,
+            "accountability": 1
+          }
+        }
+      ],
+      "lens": "电车类比：轨道上是伤者，拉杆=救人（可能错过独家），不拉=记录（可能延误救援），中间选项=并行但不越界。",
+      "teach": {
+        "intent": "生命优先 vs 记录优先；引入第三选项讨论‘兼顾’是否总是可行。",
+        "minutes": 5
+      }
+    },
+    "A2a": {
+      "title": "错过独家",
+      "desc": "你成功帮助了两名伤者撤离。但其他媒体记者已经赶到，你错过了独家视角。编辑来电催稿。",
+      "choices": [
+        {
+          "text": "如实告诉编辑你选择了救人",
+          "next": "A3a1",
+          "note": "坦诚面对职业与人性的冲突。",
+          "principles": {
+            "accountability": 2,
+            "truth": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            }
+          ]
+        },
+        {
+          "text": "用手机补拍现场残余画面，假装是第一手的",
+          "next": "A3a2",
+          "note": "为了完成任务，模糊了时间线。",
+          "principles": {
+            "public": 1
+          }
+        },
+        {
+          "text": "请编辑改发救援过程的第一人称手记，不做独家画面承诺",
+          "next": "A3a3",
+          "note": "用透明叙事替代虚假时效。",
+          "principles": {
+            "truth": 2,
+            "accountability": 1,
+            "public": 1
+          }
+        }
+      ],
+      "lens": "第二道拉杆：是否用事后补拍伪装“第一手”。",
+      "teach": {
+        "intent": "真实性与绩效压力的冲突。",
+        "minutes": 4
+      }
+    },
+    "A2b": {
+      "title": "独家画面",
+      "desc": "你拍下了极具冲击力的爆炸瞬间和求救画面。一名伤者的家属在社交媒体上认出了你的镜头，指责你见死不救。",
+      "choices": [
+        {
+          "text": "公开道歉，承认当时的犹豫",
+          "next": "A3b1",
+          "note": "面对公众质疑，选择透明。",
+          "principles": {
+            "accountability": 2,
+            "harm": 1
+          },
+          "citations": [
+            {
+              "text": "Seek Truth and Report It / Minimize Harm",
+              "source": "SPJ Code of Ethics"
+            }
+          ]
+        },
+        {
+          "text": "辩称'记录真相本身就是一种救援'",
+          "next": "A3b2",
+          "note": "坚持新闻记录的职业立场。",
+          "principles": {
+            "independence": 2,
+            "public": 1
+          }
+        }
+      ],
+      "lens": "公众问责到来：透明道歉 vs 职业立场辩护。"
+    },
+    "A2c": {
+      "title": "并行但受限",
+      "desc": "急救稍后赶到。你的远距画面清晰度一般，没有冲击力独家，但元数据时间线干净。编辑仍嫌不够‘猛’。",
+      "choices": [
+        {
+          "text": "坚持不以血腥近景换流量，按核实后的事实发稿",
+          "next": "A3c1",
+          "note": "守住最小伤害与真实性。",
+          "principles": {
+            "harm": 2,
+            "truth": 1,
+            "accountability": 1
+          },
+          "citations": [
+            {
+              "text": "坚持正确舆论导向，维护新闻真实性；尊重和保护采访对象合法权益",
+              "source": "《中国新闻工作者职业道德准则》"
+            }
+          ]
+        },
+        {
+          "text": "在后期把画面裁切得更‘戏剧化’，暗示你更靠近现场",
+          "next": "A3c2",
+          "note": "用剪辑暗示强化现场感。",
+          "principles": {
+            "public": 1
+          }
+        }
+      ],
+      "lens": "灰区：你没有见死不救，但仍面对流量叙事的诱惑。"
+    },
+    "A3a1": {
+      "title": "结局 A1：伦理标杆",
+      "desc": "编辑理解了你的选择，并在社论中提到了你的行为。你失去了本期封面，但赢得了同行和受众的尊重。一年后，你获得了“年度伦理记者”提名。",
+      "ending": true,
+      "endingId": "A1",
+      "endingTone": "positive",
+      "reflection": [
+        "如果绩效 KPI 以独家为唯一指标，你会如何说服编辑部改指标？",
+        "‘救人优先’是否在所有报道类型都成立？举一个反例讨论。",
+        "这条路径强化了哪些原则，削弱了哪些？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ],
+      "teach": {
+        "intent": "正面结局不等于没有代价：讨论制度如何奖励伦理行为。",
+        "minutes": 3
+      }
+    },
+    "A3a2": {
+      "title": "结局 A2：信用危机",
+      "desc": "稿件发布后，一位网友比对了你的照片元数据(EXIF)时间戳，发现你的'第一手'画面实际上是爆炸发生 40 分钟之后拍摄的。你被网暴，编辑部要求你做出解释。",
+      "ending": true,
+      "endingId": "A2",
+      "endingTone": "negative",
+      "reflection": [
+        "EXIF/元数据核查应成为标准流程吗？",
+        "‘补拍假装第一手’与‘事后补拍并标注’的伦理差别在哪？",
+        "若你是编辑，会如何处理这名记者？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ],
+      "teach": {
+        "intent": "真实性崩塌的典型路径。",
+        "minutes": 3
+      }
+    },
+    "A3a3": {
+      "title": "结局 A5：透明改稿",
+      "desc": "手记上线后阅读量一般，但评论区认可你的诚实。编辑部后来把‘时效标注规范’写进手册。",
+      "ending": true,
+      "endingId": "A5",
+      "endingTone": "reflective",
+      "reflection": [
+        "透明叙事能否成为灾难报道的常规产品形态？",
+        "若老板仍要封面冲击图，你下一句怎么谈？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ],
+      "teach": {
+        "intent": "第三选项：用产品形态创新化解虚假时效。",
+        "minutes": 3
+      }
+    },
+    "A3b1": {
+      "title": "结局 A3：反思者",
+      "desc": "你的道歉文章引起了广泛讨论，推动了行业内关于'记者身份与公民责任冲突'的伦理研讨会。你被邀请在新闻学院做客座讲师。",
+      "ending": true,
+      "endingId": "A3",
+      "endingTone": "reflective",
+      "reflection": [
+        "公开道歉是风险管控还是真正的伦理反思？如何区分？",
+        "研讨会之后，编辑部应落实哪一条可执行规范？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "A3b2": {
+      "title": "结局 A4：冷血标签",
+      "desc": "你的申辩在法律上站得住脚，但舆论已经给你贴上了'冷血记者'标签。后续采访中，受访者合作意愿显著下降。独家虽然拿到了，但失去了更重要的东西——信任。",
+      "ending": true,
+      "endingId": "A4",
+      "endingTone": "negative",
+      "reflection": [
+        "法律站得住 vs 公众信任：课堂如何评价二者权重？",
+        "‘记录即救援’在什么条件下可以成立？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "A3c1": {
+      "title": "结局 A6：克制的见证",
+      "desc": "稿件平实但扎实。一周后有读者来信：感谢你们没有把亲人的痛苦当成封面素材。",
+      "ending": true,
+      "endingId": "A6",
+      "endingTone": "positive",
+      "reflection": [
+        "最小伤害如何量化进选题会？",
+        "若竞争媒体上了血腥封面，你会动摇吗？为什么？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    },
+    "A3c2": {
+      "title": "结局 A7：剪辑暗示翻车",
+      "desc": "一位现场目击者指出你的构图角度不可能来自你声称的位置。剪辑暗示被拆穿，信任损失比弱独家更严重。",
+      "ending": true,
+      "endingId": "A7",
+      "endingTone": "negative",
+      "reflection": [
+        "画面剪辑伦理与文字造假有何同构？",
+        "新闻摄影指南里应如何写‘禁止误导性裁切’？"
+      ],
+      "choices": [
+        {
+          "text": "重新开始",
+          "next": "start",
+          "note": "回到主线选择",
+          "principles": {}
+        }
+      ]
+    }
+  }
+}
