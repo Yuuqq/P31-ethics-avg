@@ -49,7 +49,9 @@
 ## 7. Risks & Mitigations
 
 - **Risk**: 剧情分支覆盖有限
-- **Mitigation**: 支持 JSON 扩展剧本
+- **Mitigation**: 支持 JSON 扩展剧本（见 ROADMAP Phase 1）
+- **Risk**: 课堂复盘缺少结构化讨论抓手
+- **Mitigation**: 结局反思题 + 准则引用（ROADMAP Phase 2）
 
 ## 8. Acceptance Criteria
 
@@ -60,3 +62,7 @@
 - [x] 纯静态页面可部署 GitHub Pages
 - [x] 移动端可用
 - [x] 隐私提示清晰可见
+
+## 9. Roadmap
+
+后续分期（剧本 JSON、课堂讨论、分支地图、新线等）见 [ROADMAP.md](./ROADMAP.md)。

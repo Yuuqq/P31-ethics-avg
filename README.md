@@ -37,6 +37,10 @@
 - `sw.js` — 📱 PWA Service Worker
 - `pm-metrics.js` — 📊 使用量遥测
 
+## 🗺️ 优化计划
+
+后续完善路线（参考 ink / Twine / ChoiceScript 等仓库）见 [ROADMAP.md](./ROADMAP.md)，可执行勾选清单见 [TASKS.md](./TASKS.md)。
+
 ## 📄 许可
 
 本项目为新闻素养教学工具，仅供学习与研究使用。
